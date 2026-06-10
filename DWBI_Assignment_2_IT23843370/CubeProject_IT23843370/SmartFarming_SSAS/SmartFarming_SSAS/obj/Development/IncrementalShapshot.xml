@@ -1,0 +1,89 @@
+﻿<DeploymentSnapshot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <Target>
+    <Database>SmartFarming_SSAS</Database>
+    <Server>THARUSHA\SSAS2022</Server>
+    <ConnectionString>Data Source=THARUSHA\SSAS2022;Timeout=0</ConnectionString>
+  </Target>
+  <Options>
+    <TransactionalDeployment>false</TransactionalDeployment>
+    <PartitionDeployment>DeployPartitions</PartitionDeployment>
+    <RoleDeployment>DeployRolesRetainMembers</RoleDeployment>
+    <ProcessingOption>Default</ProcessingOption>
+    <OutputScript></OutputScript>
+    <ImpactAnalysisFile></ImpactAnalysisFile>
+    <ConfigurationSettingsDeployment>Deploy</ConfigurationSettingsDeployment>
+    <OptimizationSettingsDeployment>Deploy</OptimizationSettingsDeployment>
+    <WriteBackTableCreation>UseExisting</WriteBackTableCreation>
+  </Options>
+  <Snapshot>
+    <ObjectSnapshots>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.RelationalDataSource</Type>
+        <TimeStamp>ev/m/EmXqHaC99QG3l7pUNsgv70=3/31/2026 3:51:03 PM3/31/2026 12:57:17 PM</TimeStamp>
+        <ID>
+          <String>DS_SmartFarming_DW</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>1vDUnCoH2aVrg1xxjvGxVeK24mg=3/31/2026 1:02:50 PM3/31/2026 12:59:45 PM</TimeStamp>
+        <ID>
+          <String>DSV_SmartFarming_DW</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>mqlHjl26GyiJS1TWiM1ZjRSSzpw=3/31/2026 1:13:30 PM3/31/2026 1:05:28 PM</TimeStamp>
+        <ID>
+          <String>Dim Farm</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>PyPRRbBfnzQq10+fGK/GDyNwnKQ=3/31/2026 1:14:23 PM3/31/2026 1:05:28 PM</TimeStamp>
+        <ID>
+          <String>Dim Crop</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>gLSa6pZ19p9vrEpkVsUJFCIzCV4=3/31/2026 1:15:36 PM3/31/2026 1:05:28 PM</TimeStamp>
+        <ID>
+          <String>Dim Environment</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>CLtiSrg7TzuRNIYadoROQ2kg2R0=3/31/2026 1:41:20 PM3/31/2026 1:05:28 PM</TimeStamp>
+        <ID>
+          <String>Dim Date</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>ovk7FbGGRZ8nFZaxWpJt5+fGULI=3/31/2026 1:18:25 PM3/31/2026 1:05:28 PM</TimeStamp>
+        <ID>
+          <String>Dim Practice</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>v0LuAmg1ML0lgbL3MzuR3M6+EPo=3/31/2026 3:15:42 PM3/31/2026 1:05:28 PMgD4/Wi1zthdX0gCc8HnLRQqdoi0=3/31/2026 1:05:29 PM3/31/2026 1:05:28 PM</TimeStamp>
+        <ID>
+          <String>Cube_SmartFarming</String>
+        </ID>
+      </ObjectSnapshot>
+    </ObjectSnapshots>
+    <DatabaseSnapshot>
+      <Type>Microsoft.AnalysisServices.Database</Type>
+      <TimeStamp>TzA6TmwmVWyRh43TYp633TY9pbs=3/31/2026 11:47:11 AM3/31/2026 11:47:10 AM</TimeStamp>
+      <ID>
+        <String>SmartFarming_SSAS</String>
+      </ID>
+    </DatabaseSnapshot>
+    <Granularity>Coarse</Granularity>
+  </Snapshot>
+  <AssemblyLocations />
+  <ProcessingComplete>true</ProcessingComplete>
+  <LastDeployed>2026-03-31T10:29:54.74Z</LastDeployed>
+</DeploymentSnapshot>

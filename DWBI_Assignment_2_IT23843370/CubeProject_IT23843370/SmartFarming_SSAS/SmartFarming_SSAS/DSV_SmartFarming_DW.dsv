@@ -1,0 +1,388 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="79a6f76e-2f9a-4561-94ea-03413fbd7037" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>DSV_SmartFarming_DW</ID>
+  <Name>DSV_SmartFarming_DW</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:NameMatchingCriteria</Name>
+      <Value>1</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout>
+              <dds>
+                <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="12" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-3261" scrolltop="189" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="95" x="21458" y="14155" backcolor="16119285" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+                  <font>
+                    <ddsxmlobjectstreamwrapper binary="01000000900144420100065461686f6d61" />
+                  </font>
+                  <mouseicon>
+                    <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+                  </mouseicon>
+                </diagram>
+                <layoutmanager>
+                  <ddsxmlobj />
+                </layoutmanager>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimCrop" left="3024" top="12102" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3784" height="2302" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000c80e0000fe080000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_DimCrop" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimDate" left="11215" top="11127" logicalid="2" controlid="2" masterid="0" hint1="0" hint2="0" width="3000" height="3149" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000b80b00004d0c0000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_DimDate" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimEnvironment" left="12212" top="4992" logicalid="3" controlid="3" masterid="0" hint1="0" hint2="0" width="3360" height="4419" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000200d000043110000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_DimEnvironment" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimFarm" left="20" top="4992" logicalid="4" controlid="4" masterid="0" hint1="0" hint2="0" width="3000" height="4419" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000043110000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_DimFarm" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimPractice" left="6367" top="613" logicalid="5" controlid="5" masterid="0" hint1="0" hint2="0" width="3000" height="2302" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000b80b0000fe080000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_DimPractice" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="FactCropProduction" left="5561" top="4456" logicalid="6" controlid="6" masterid="0" hint1="0" hint2="0" width="4392" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e00002811000088130000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_FactCropProduction" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="2720" top="6656" logicalid="7" controlid="7" masterid="0" hint1="0" hint2="0" width="3141" height="945" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FactCropProduction-DimFarm]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="6" sourceattachpoint="17" destattachpoint="22" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="3020" y="7201" />
+                    <point x="4220" y="7201" />
+                    <point x="4220" y="6956" />
+                    <point x="5561" y="6956" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="4517" top="9156" logicalid="8" controlid="8" masterid="0" hint1="0" hint2="0" width="2440" height="3446" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FactCropProduction-DimCrop]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="6" sourceattachpoint="6" destattachpoint="3" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="4916" y="12102" />
+                    <point x="4916" y="10902" />
+                    <point x="6657" y="10902" />
+                    <point x="6657" y="9456" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="9653" top="6656" logicalid="9" controlid="9" masterid="0" hint1="0" hint2="0" width="2859" height="945" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FactCropProduction-DimEnvironment]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="6" sourceattachpoint="16" destattachpoint="23" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="12212" y="7201" />
+                    <point x="11012" y="7201" />
+                    <point x="11012" y="6956" />
+                    <point x="9953" y="6956" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8007" top="9156" logicalid="10" controlid="10" masterid="0" hint1="0" hint2="0" width="4558" height="2471" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FactCropProduction-DimDate]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="6" sourceattachpoint="2" destattachpoint="9" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="12165" y="11127" />
+                    <point x="12165" y="10727" />
+                    <point x="8307" y="10727" />
+                    <point x="8307" y="9456" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="5807" top="2416" logicalid="11" controlid="11" masterid="0" hint1="0" hint2="0" width="1360" height="2340" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FactCropProduction-DimPractice]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="6" sourceattachpoint="1" destattachpoint="0" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="6767" y="2915" />
+                    <point x="6767" y="3449" />
+                    <point x="6107" y="3449" />
+                    <point x="6107" y="4456" />
+                  </connector>
+                </ddscontrol>
+              </dds>
+</DiagramLayout>
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>-3261</DiagramViewPortLeft>
+            <DiagramViewPortTop>189</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>95</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>DS_SmartFarming_DW</DataSourceID>
+  <Schema>
+    <xs:schema id="DSV_SmartFarming_DW" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="DSV_SmartFarming_DW" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="b8a783c3-f1ed-43d2-a5e7-6f2d32dd3790">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="dbo_DimCrop" msprop:design-time-name="afcb9082-1b6e-4efb-a868-f70ac0f9fb77" msprop:FriendlyName="DimCrop" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="DimCrop">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="crop_key" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="crop_key" msprop:DbColumnName="crop_key" msprop:design-time-name="4992f00b-9cbd-4f37-81d0-ed6a0b491bad" type="xs:int" />
+                  <xs:element name="crop_type" msprop:FriendlyName="crop_type" msprop:DbColumnName="crop_type" msprop:design-time-name="bcc1ee03-edd6-4f53-84db-d4bf58ea9ddc" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="crop_disease_status" msprop:FriendlyName="crop_disease_status" msprop:DbColumnName="crop_disease_status" msprop:design-time-name="a72c65bf-3362-4d59-8a98-2cd9ffb2487a" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimDate" msprop:design-time-name="ef7ecfbd-a435-4474-8ba2-0df033cb649f" msprop:FriendlyName="DimDate" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="DimDate">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="date_key" msprop:FriendlyName="date_key" msprop:DbColumnName="date_key" msprop:design-time-name="ed805932-f6ea-4b04-b142-64cf90dc4555" type="xs:int" />
+                  <xs:element name="full_date" msprop:FriendlyName="full_date" msprop:DbColumnName="full_date" msprop:design-time-name="b919121d-f320-4a38-8e11-72504319eda6" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="day" msprop:FriendlyName="day" msprop:DbColumnName="day" msprop:design-time-name="9e178fde-b9d3-4647-a1c4-fa3d1ff087bb" type="xs:int" minOccurs="0" />
+                  <xs:element name="month" msprop:FriendlyName="month" msprop:DbColumnName="month" msprop:design-time-name="bf1cfdfb-ff47-4126-aa5c-5a58493c27b4" type="xs:int" minOccurs="0" />
+                  <xs:element name="year" msprop:FriendlyName="year" msprop:DbColumnName="year" msprop:design-time-name="f45b9365-83a4-4a2c-94b7-bf8de68fbb2f" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimEnvironment" msprop:design-time-name="cf4a9694-143f-40a3-98fd-c40acebf9ebb" msprop:FriendlyName="DimEnvironment" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="DimEnvironment">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="environment_key" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="environment_key" msprop:DbColumnName="environment_key" msprop:design-time-name="a34fe777-b3fa-4e01-868c-806438f90d2c" type="xs:int" />
+                  <xs:element name="soil_moisture" msprop:FriendlyName="soil_moisture" msprop:DbColumnName="soil_moisture" msprop:design-time-name="180974f6-4022-440a-b761-7974c45ed4e4" type="xs:double" minOccurs="0" />
+                  <xs:element name="soil_pH" msprop:FriendlyName="soil_pH" msprop:DbColumnName="soil_pH" msprop:design-time-name="1ea45604-fba3-4fbb-b130-337a94ca2b85" type="xs:double" minOccurs="0" />
+                  <xs:element name="temperature" msprop:FriendlyName="temperature" msprop:DbColumnName="temperature" msprop:design-time-name="2b8b27f0-8cc9-4a20-be8f-933992811c7e" type="xs:double" minOccurs="0" />
+                  <xs:element name="rainfall" msprop:FriendlyName="rainfall" msprop:DbColumnName="rainfall" msprop:design-time-name="40a928ee-8c44-4f12-8181-e9a9154c6c37" type="xs:double" minOccurs="0" />
+                  <xs:element name="humidity" msprop:FriendlyName="humidity" msprop:DbColumnName="humidity" msprop:design-time-name="59f06f0b-3012-4acf-9a22-fdcebbf8da64" type="xs:double" minOccurs="0" />
+                  <xs:element name="sunlight_hours" msprop:FriendlyName="sunlight_hours" msprop:DbColumnName="sunlight_hours" msprop:design-time-name="b11ed618-efd2-409d-8f9e-f6966057b0e9" type="xs:double" minOccurs="0" />
+                  <xs:element name="sensor_id" msprop:FriendlyName="sensor_id" msprop:DbColumnName="sensor_id" msprop:design-time-name="6cf46968-07ec-4bfb-9250-5bc9ba47c223" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimFarm" msprop:design-time-name="c2654656-dacd-4c39-b312-3e0f3b2f235f" msprop:FriendlyName="DimFarm" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="DimFarm">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="farm_key" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="farm_key" msprop:DbColumnName="farm_key" msprop:design-time-name="fd781ed3-0034-499a-ac56-da7ac075e872" type="xs:int" />
+                  <xs:element name="farm_id" msprop:FriendlyName="farm_id" msprop:DbColumnName="farm_id" msprop:design-time-name="8c4f36bc-741f-477a-b75b-948866af674f" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="region" msprop:FriendlyName="region" msprop:DbColumnName="region" msprop:design-time-name="5cb6140c-62f7-41d5-b11b-0c4dbe943b9d" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="latitude" msprop:FriendlyName="latitude" msprop:DbColumnName="latitude" msprop:design-time-name="a846b41b-b886-47f5-a3fd-d1a89fd7ae47" type="xs:double" minOccurs="0" />
+                  <xs:element name="longitude" msprop:FriendlyName="longitude" msprop:DbColumnName="longitude" msprop:design-time-name="f19bc12d-d399-4017-af22-65a8c0c018a9" type="xs:double" minOccurs="0" />
+                  <xs:element name="start_date" msprop:FriendlyName="start_date" msprop:DbColumnName="start_date" msprop:design-time-name="122e1cd1-ccb9-49ce-8165-d22b23893460" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="end_date" msprop:FriendlyName="end_date" msprop:DbColumnName="end_date" msprop:design-time-name="a6629c6f-a777-4474-9f24-4e607f4fdd1f" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="is_current" msprop:FriendlyName="is_current" msprop:DbColumnName="is_current" msprop:design-time-name="67f721fb-24ed-4825-b094-582dbb9d2080" type="xs:boolean" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimPractice" msprop:design-time-name="683e4cb0-12b9-4e01-bb57-79677e42ec72" msprop:FriendlyName="DimPractice" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="DimPractice">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="practice_key" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="practice_key" msprop:DbColumnName="practice_key" msprop:design-time-name="19ffeeb0-4c44-438e-bab4-1183d5ee0957" type="xs:int" />
+                  <xs:element name="irrigation_type" msprop:FriendlyName="irrigation_type" msprop:DbColumnName="irrigation_type" msprop:design-time-name="09c0003d-5cbb-4b5f-b625-b1f9c84042c1" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="fertilizer_type" msprop:FriendlyName="fertilizer_type" msprop:DbColumnName="fertilizer_type" msprop:design-time-name="b29eecfd-d91d-48cf-ae8e-526b288895b5" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_FactCropProduction" msprop:design-time-name="99e0fa2b-45f1-4d63-acb5-889375d5ff55" msprop:FriendlyName="FactCropProduction" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="FactCropProduction">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="fact_id" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="fact_id" msprop:DbColumnName="fact_id" msprop:design-time-name="7b486652-a96d-4f76-8581-8c5087d4812d" type="xs:int" />
+                  <xs:element name="farm_key" msprop:FriendlyName="farm_key" msprop:DbColumnName="farm_key" msprop:design-time-name="e103e25a-f310-452e-820b-963c2dd03a0d" type="xs:int" minOccurs="0" />
+                  <xs:element name="crop_key" msprop:FriendlyName="crop_key" msprop:DbColumnName="crop_key" msprop:design-time-name="b28943e7-f636-45fe-971b-e5322e6c1649" type="xs:int" minOccurs="0" />
+                  <xs:element name="environment_key" msprop:FriendlyName="environment_key" msprop:DbColumnName="environment_key" msprop:design-time-name="f0cc0cdc-b312-4650-99a7-169d1692f690" type="xs:int" minOccurs="0" />
+                  <xs:element name="date_key" msprop:FriendlyName="date_key" msprop:DbColumnName="date_key" msprop:design-time-name="56761179-4b18-4b88-b815-8e6f53477da0" type="xs:int" minOccurs="0" />
+                  <xs:element name="practice_key" msprop:FriendlyName="practice_key" msprop:DbColumnName="practice_key" msprop:design-time-name="c47d93aa-3e22-4b4f-9cf5-ae035b9668dc" type="xs:int" minOccurs="0" />
+                  <xs:element name="yield_kg_per_hectare" msprop:FriendlyName="yield_kg_per_hectare" msprop:DbColumnName="yield_kg_per_hectare" msprop:design-time-name="933c4cfb-66cc-401e-a41c-6168468a307a" type="xs:double" minOccurs="0" />
+                  <xs:element name="pesticide_usage_ml" msprop:FriendlyName="pesticide_usage_ml" msprop:DbColumnName="pesticide_usage_ml" msprop:design-time-name="a1da6a79-dd3b-4320-8d70-ead74cbae24e" type="xs:double" minOccurs="0" />
+                  <xs:element name="NDVI_index" msprop:FriendlyName="NDVI_index" msprop:DbColumnName="NDVI_index" msprop:design-time-name="acce77b9-0045-43a3-bba5-f37dca912a12" type="xs:double" minOccurs="0" />
+                  <xs:element name="accm_txn_create_time" msprop:FriendlyName="accm_txn_create_time" msprop:DbColumnName="accm_txn_create_time" msprop:design-time-name="58633c0e-0c2b-4121-bdb1-43c8fd3a15c2" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="accm_txn_complete_time" msprop:FriendlyName="accm_txn_complete_time" msprop:DbColumnName="accm_txn_complete_time" msprop:design-time-name="b0a2f383-eb0e-4838-afa8-497f29c507e0" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="txn_process_time_hours" msprop:FriendlyName="txn_process_time_hours" msprop:DbColumnName="txn_process_time_hours" msprop:design-time-name="9c62a540-5e93-48cc-8157-8eb38ef3df8b" type="xs:double" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimCrop" />
+          <xs:field xpath="crop_key" />
+        </xs:unique>
+        <xs:unique name="dbo_DimDate_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimDate" />
+          <xs:field xpath="date_key" />
+        </xs:unique>
+        <xs:unique name="dbo_DimEnvironment_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimEnvironment" />
+          <xs:field xpath="environment_key" />
+        </xs:unique>
+        <xs:unique name="dbo_DimFarm_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimFarm" />
+          <xs:field xpath="farm_key" />
+        </xs:unique>
+        <xs:unique name="dbo_DimPractice_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimPractice" />
+          <xs:field xpath="practice_key" />
+        </xs:unique>
+        <xs:unique name="dbo_FactCropProduction_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_FactCropProduction" />
+          <xs:field xpath="fact_id" />
+        </xs:unique>
+      </xs:element>
+      <xs:annotation>
+        <xs:appinfo>
+          <msdata:Relationship name="FactCropProduction-DimFarm" msdata:parent="dbo_DimFarm" msdata:child="dbo_FactCropProduction" msdata:parentkey="farm_key" msdata:childkey="farm_key" />
+          <msdata:Relationship name="FactCropProduction-DimCrop" msdata:parent="dbo_DimCrop" msdata:child="dbo_FactCropProduction" msdata:parentkey="crop_key" msdata:childkey="crop_key" />
+          <msdata:Relationship name="FactCropProduction-DimEnvironment" msdata:parent="dbo_DimEnvironment" msdata:child="dbo_FactCropProduction" msdata:parentkey="environment_key" msdata:childkey="environment_key" />
+          <msdata:Relationship name="FactCropProduction-DimDate" msdata:parent="dbo_DimDate" msdata:child="dbo_FactCropProduction" msdata:parentkey="date_key" msdata:childkey="date_key" />
+          <msdata:Relationship name="FactCropProduction-DimPractice" msdata:parent="dbo_DimPractice" msdata:child="dbo_FactCropProduction" msdata:parentkey="practice_key" msdata:childkey="practice_key" />
+        </xs:appinfo>
+      </xs:annotation>
+    </xs:schema>
+    <DSV_SmartFarming_DW xmlns="" />
+  </Schema>
+</DataSourceView>

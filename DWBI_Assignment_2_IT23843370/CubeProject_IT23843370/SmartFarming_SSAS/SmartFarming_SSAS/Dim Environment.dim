@@ -1,0 +1,238 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="a424adf7-5f13-4017-bbfc-eb2d41b494df" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Dim Environment</ID>
+  <Name>Dim Environment</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-2202" scrolltop="-3810" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="7805" y="12039" backcolor="16119285" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900144420100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimEnvironment" left="20" top="0" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3360" height="4419" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000200d000043110000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimEnvironment" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-2202</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-3810</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="20bff9d3-50b4-4639-a609-3467b9087a9f">
+    <DataSourceViewID>DSV_SmartFarming_DW</DataSourceViewID>
+  </Source>
+  <UnknownMember>Visible</UnknownMember>
+  <ErrorConfiguration dwd:design-time-name="509f8047-1fd7-4cba-85aa-df68aca950c9">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="9aa964e7-3f38-44c7-bf11-55ec9b990122">
+      <ID>Environment Key</ID>
+      <Name>Environment Key</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="ca127e4d-349d-49b4-a2d8-f3bc64c428ce">
+          <DataType>Integer</DataType>
+          <NullProcessing>UnknownMember</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="74ae89b9-798a-4c2a-8113-ad06f457ea85">
+            <TableID>dbo_DimEnvironment</TableID>
+            <ColumnID>environment_key</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="e7e5bac4-39b6-4b35-aeb3-5834a3279c65">
+          <AttributeID>Soil Moisture</AttributeID>
+          <Name>Soil Moisture</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="32c3c3e7-092e-4581-bfb2-6ace661dd663">
+          <AttributeID>Soil p H</AttributeID>
+          <Name>Soil p H</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="4d2c0946-966a-474b-818f-5edfd53494cd">
+          <AttributeID>Temperature</AttributeID>
+          <Name>Temperature</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="fe524f64-eaa4-45fc-ab4c-f65caa538219">
+          <AttributeID>Rainfall</AttributeID>
+          <Name>Rainfall</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="3b8dfc51-fe74-4114-bc0d-d6cef774af4f">
+          <AttributeID>Humidity</AttributeID>
+          <Name>Humidity</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="fca9eb41-bb99-4110-81ce-dadfa4e2abf3">
+          <AttributeID>Sunlight Hours</AttributeID>
+          <Name>Sunlight Hours</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="af63195f-637f-46af-b821-263bf4fcbc9a">
+          <AttributeID>Sensor Id</AttributeID>
+          <Name>Sensor Id</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="06511f5b-2dc3-443c-b536-c58e589a9481">
+      <ID>Soil Moisture</ID>
+      <Name>Soil Moisture</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="c473ccd6-99e7-484d-a9c0-34c80c055c51">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="1d0e35e3-de27-48eb-b623-794c820c2d83">
+            <TableID>dbo_DimEnvironment</TableID>
+            <ColumnID>soil_moisture</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="fc17e86c-13b8-40fd-86b7-b27ad7c38cbb">
+      <ID>Soil p H</ID>
+      <Name>Soil p H</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="c97cc30d-98e0-4789-8e33-709400ed9f5a">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="e65f18d8-cc68-4881-97b8-c26e02e4b581">
+            <TableID>dbo_DimEnvironment</TableID>
+            <ColumnID>soil_pH</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="de449b88-48d6-4bd5-97cc-00c4659dd94b">
+      <ID>Temperature</ID>
+      <Name>Temperature</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="d5d21187-016c-4ad6-9c1f-08eb04c4206a">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="42f00384-b08c-468f-916d-81dffce12074">
+            <TableID>dbo_DimEnvironment</TableID>
+            <ColumnID>temperature</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="12bdaf20-03db-4324-b442-b3c078815d4a">
+      <ID>Rainfall</ID>
+      <Name>Rainfall</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="4d2b62d4-ea88-4bbf-b885-55c315ce82a1">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="5eaf19ad-fe88-4caf-8e4e-a41449408044">
+            <TableID>dbo_DimEnvironment</TableID>
+            <ColumnID>rainfall</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="6a623335-d24f-4fd2-b65b-6ade34007def">
+      <ID>Humidity</ID>
+      <Name>Humidity</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="0c64bf23-3442-46ee-abf1-fb0cf80f3ddc">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="8d9e5016-fe9d-4a7d-9450-84307b732a61">
+            <TableID>dbo_DimEnvironment</TableID>
+            <ColumnID>humidity</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="288a563e-7609-4805-9864-b073a517a3fb">
+      <ID>Sunlight Hours</ID>
+      <Name>Sunlight Hours</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="6fdd8e00-71eb-4f89-a597-211098ee3228">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="2d53807e-147b-4e69-bc24-8cb7c5f785ab">
+            <TableID>dbo_DimEnvironment</TableID>
+            <ColumnID>sunlight_hours</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="95242762-80a7-4056-bf0c-5e646d576c49">
+      <ID>Sensor Id</ID>
+      <Name>Sensor Id</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="fe3f8ca2-b025-4475-b927-e46f11f32841">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="d9b03d80-7090-4ed1-be63-5ac30178ceb1">
+            <TableID>dbo_DimEnvironment</TableID>
+            <ColumnID>sensor_id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>
